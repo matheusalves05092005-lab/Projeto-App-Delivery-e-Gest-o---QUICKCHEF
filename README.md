@@ -13,7 +13,9 @@ O QUICKCHEF foi criado com o objetivo de oferecer uma interface moderna, intuiti
 - Interface intuitiva
 
 ## 🎨 Protótipo no Figma
-[](https://www.figma.com/design/uOjvIqAAk37qPlP0Wh6d2L/QUICKCHEF?node-id=0-1&t=oX2Lrn0eP61u3F1M-1)
+[
+](https://www.figma.com/design/uOjvIqAAk37qPlP0Wh6d2L/QUICKCHEF?node-id=0-1&t=oX2Lrn0eP61u3F1M-1
+)
 
 ## 🚀 Tecnologias Utilizadas
 - Figma
